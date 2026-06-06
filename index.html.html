@@ -1,0 +1,41 @@
+<html>
+<head>
+    <title>Markup</title>
+</head>
+
+<body bgcolor="gray">
+
+    <center>
+        <h1 style="font-size:40px; color:white;">
+            Markup de la RAM
+        </h1>
+    </center>
+
+    <center>
+        <img src="img rack.jpg" width="300" height="400">
+    </center>
+
+    <form>
+
+        <center>
+            <input type="color" id="estadoColor" value="#000000">
+        </center>
+
+        <br>
+
+        <center>
+            <p style="color:blue;">Activo</p>
+            <input type="radio" name="Estado" value="Activo"
+                   onclick="document.getElementById('estadoColor').value='#00FF00'">
+        </center>
+
+        <center>
+            <p style="color:blue;">Inactivo</p>
+            <input type="radio" name="Estado" value="Inactivo"
+                   onclick="document.getElementById('estadoColor').value='#FF0000'">
+        </center>
+
+    </form>
+
+</body>
+</html>
